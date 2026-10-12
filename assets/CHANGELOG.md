@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v4.2.0] - 2026-10-12
+
+### Added
+
+- Search for streams by streamer name, title, or affiliation
+  - Desktop: search box in the top bar with quick results as you type; press `/` to focus it
+  - Mobile: search icon in the top bar that opens the new search page
+- Search page with filters for status, platform, and affiliation
+
 ## [v4.1.0] - 2026-01-13
 
 ### Changed
