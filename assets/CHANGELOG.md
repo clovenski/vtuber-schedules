@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v4.2.1] - 2027-01-01
+
+### Changed
+
+- Copyright year to be dynamic
+
 ## [v4.2.0] - 2026-10-12
 
 ### Added
